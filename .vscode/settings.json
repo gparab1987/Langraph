@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/gaura/Agentic AI/Projects/Langraph/LangGraph-Course/.venv/Scripts/python.exe",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.extraPaths": [
+    "C:/Users/gaura/Agentic AI/Projects/Langraph/LangGraph-Course/.venv/Lib/site-packages"
+  ]
+}

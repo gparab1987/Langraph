@@ -1,0 +1,5 @@
+Your Conversation Log:
+You: What is my name?
+AI: I'm sorry, but I don't have access to personal data or the ability to know your name.
+
+End of Conversation
